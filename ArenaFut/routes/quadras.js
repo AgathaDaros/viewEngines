@@ -9,5 +9,8 @@ router.get('/', function(req, res, next) {
 router.get('/agendamentos', function(req, res, next) {
   res.render('agendamentos', { title: 'Você está em agendamentos' });
 });
+router.get('/treinos', function(req, res, next) {
+  res.render('treinos', { title: 'Treinos Personalizados' });
+});
 
 module.exports = router;

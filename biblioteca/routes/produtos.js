@@ -7,8 +7,8 @@ router.get('/', function(req, res, next) {
 });
 
 /* GET home page. */
-router.get('/index', function(req, res, next) {
-  res.render('index', { title: 'Produto' });
+router.get('/livros', function(req, res, next) {
+  res.render('livros', { title: 'Seus livros aqui' });
 });
 
 module.exports = router;
